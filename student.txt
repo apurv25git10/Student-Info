@@ -1,1 +1,2 @@
 name: Apurv
+subject:maths,computer,english
